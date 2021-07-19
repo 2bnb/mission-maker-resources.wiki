@@ -10,4 +10,5 @@ Welcome to the mission-maker-resources wiki!
 
 # Misc
 ## Scripts
+- Script name - Script Link - Script instructions
 ## Other Resources
