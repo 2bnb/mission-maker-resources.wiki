@@ -12,3 +12,4 @@ Welcome to the mission-maker-resources wiki!
 ## Scripts
 - Script name - Script Link - Installation Guide + User Guide, both with pretty pictures
 ## Other Resources
+- [Tinter-Furniture - Occupy House with Furniture](https://github.com/Tinter/Tinter-Furniture)
