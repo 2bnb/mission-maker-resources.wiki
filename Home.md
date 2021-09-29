@@ -13,3 +13,5 @@ Welcome to the mission-maker-resources wiki!
 - Script name - Script Link - Installation Guide + User Guide, both with pretty pictures
 ## Other Resources
 - [Tinter-Furniture - Occupy House with Furniture](https://github.com/Tinter/Tinter-Furniture)
+
+Don't forget to add: https://foxhound.international/arma-3-eden-scripting.html
